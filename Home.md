@@ -5,7 +5,7 @@
 
 This is an area where contributors can share ideas, information, notes, and artifacts.
 
-For more information on how to work with this Wiki please see [Information](Information)
+For more information on how to work with this Wiki please see [Instructions](Instructions)
 
 To see our Roster go to [Roster](Roster)
 

@@ -11,6 +11,6 @@ To see our Roster go to [Roster](Roster)
 
 To see our Meeting Schedule go to [Schedule](Schedule)
 
-To see our Governance Information go to [Governance Information](Governance Information)
+To see our Governance Information go to [Governance Information](Governance-Information)
 
  

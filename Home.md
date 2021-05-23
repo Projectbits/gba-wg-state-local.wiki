@@ -6,7 +6,11 @@
 This is an area where contributors can share ideas, information, notes, and artifacts.
 
 For more information on how to work with this Wiki please see [Information](Information)
+
 To see our Roster go to [Roster](Roster)
+
 To see our Meeting Schedule go to [Schedule](Schedule)
+
 To see our Governance Information go to [Governance Information](Governance Information)
+
  

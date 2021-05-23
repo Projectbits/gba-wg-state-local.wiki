@@ -13,4 +13,10 @@ To see our Meeting Schedule go to [Schedule](Schedule)
 
 To see our Governance Information go to [Governance Information](Governance-Information)
 
+
+
+You can find out more [About](About)
+
+You can contact us here [Contact](Contact)
+
  

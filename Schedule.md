@@ -1,11 +1,11 @@
 Schedule
 
-Kickoff Meeting TBD
-Meeting Cadence
-Meeting Location
-Meeting Wall
+* Kickoff Meeting TBD
+* Meeting Cadence
+* Meeting Location
+* Meeting Wall
 
-Next Meeting
-Meeting Minutes
+* Next Meeting
+* Meeting Minutes
 
 

@@ -3,4 +3,6 @@
 
 This is an area where contributors can share ideas, information, notes, and artifacts.
 
+For more information on how to work with this Wiki please see [Information](Information)
+
  
